@@ -1,9 +1,34 @@
 # OS / editor
 .DS_Store
 Thumbs.db
+Desktop.ini
 .idea/
 .vscode/
 *.swp
 *~
+~$*
+
+# Secrets / local environment
 .env
+.env.*
+
+# Logs & temporary files
 *.log
+*.tmp
+*.bak
+
+# Firmware archives, partition images, PIT files, and device backups
+# (Prevents committing multi-GB firmware packages or sensitive EFS/NVRAM dumps)
+*.tar
+*.tar.md5
+*.md5
+*.lz4
+*.img
+*.pit
+*.bin
+*.zip
+*.7z
+*.rar
+efs/
+backups/
+firmware/
